@@ -9,7 +9,6 @@ Logistic regression, end to end. The project uses the **real NHS England readmis
 
 - 📊 **[Live dashboard](https://nhs-readmission-risk.streamlit.app/)**: trust funnel explorer, inequality trends and a patient risk calculator with a cost-based follow-up decision
 - 📄 **[Executive summary](docs/executive_summary.md)** · [Model development document](docs/model_development_document.md) · [Validation report](docs/validation_report.md)
-- 🎓 **[learn/](learn/README.md)**: a 10-lesson logistic regression course, from basics to industry practice, built on this project's data
 
 ## Headline results
 
@@ -65,7 +64,7 @@ Notebook sources (percent format) are in `notebooks/src/`.
 git clone https://github.com/TilakHeble/nhs-readmission-risk && cd nhs-readmission-risk
 make install      # pip install -e ".[dev,dashboard]"
 make data         # build processed data from the committed raw CSV (runs the data contracts)
-make test         # 35 tests: reader, contracts, IRLS vs statsmodels, funnel, metrics, model, dashboard, every lesson
+make test         # 25 tests: reader, contracts, IRLS vs statsmodels, funnel, metrics, model, dashboard
 make notebooks    # execute notebooks 01-06
 make dashboard    # streamlit run dashboards/app.py
 ```
@@ -88,7 +87,6 @@ models/                   champion, baseline and LACE models as JSON; validation
 notebooks/                six executed notebooks (+ sources)
 dashboards/app.py         Streamlit app
 docs/                     executive summary, model development document, validation report, figures
-learn/                    logistic regression course
 tests/                    pytest suite (CI on every push)
 ```
 

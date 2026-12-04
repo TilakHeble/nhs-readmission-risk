@@ -94,5 +94,5 @@ Every step is significant by a quasi-likelihood F-test. M5 is the interpretation
 pip install -e ".[dev,dashboard]"
 python -m nhsread.ingest.build          # processed data + contracts
 make notebooks                          # executes notebooks 01-06
-pytest -q                               # 35 tests incl. every lesson code block and the dashboard
+pytest -q                               # full test suite incl. the dashboard
 ```
